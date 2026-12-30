@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "OKX Checker API",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "All",
+  "url": "https://www.checkerleak.com/products/okx-checker",
+  "description": "Real-time silent cryptocurrency exchange KYC registration footprint verification API by CheckerLeak.com.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0.90",
+    "priceCurrency": "USD",
+    "description": "Starting from $0.90 per 10,000 queries."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CheckerLeak.com",
+    "url": "https://www.checkerleak.com"
+  }
+}
